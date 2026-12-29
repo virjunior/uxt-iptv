@@ -29,7 +29,7 @@ Os canais e títulos dos prints são falsos, gerados por um servidor de teste do
 - Na TV, pelo app Downloader: `uxt-iptv.pages.dev/apk`
 - APK mais recente: [Releases](https://github.com/virjunior/uxt-iptv/releases/latest)
 
-A versão publicada é a 0.6, em desenvolvimento. Ela instala por cima da 0.5 e mantém as listas. Quem ainda tem a 0.4 vai
+A versão publicada é a 0.7, em desenvolvimento. Ela instala por cima da 0.6 e da 0.5 e mantém as listas. Quem ainda tem a 0.4 vai
 instalar a nova como um app separado.
 
 ## Arquitetura

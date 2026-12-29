@@ -21,7 +21,7 @@ Os canais e títulos dos prints são falsos, gerados por um servidor de teste do
 - Entra com Xtream (servidor, usuário e senha) ou com um link M3U, com vários perfis.
 - TV ao vivo, filmes, séries, guia de programação, busca, favoritos e continuar assistindo.
 - Navegação inteira pelo controle remoto, e o mesmo APK serve o celular.
-- Bloqueio de categorias por PIN, diagnóstico de conexão e picture-in-picture.
+- Bloqueio de categorias por PIN, que tranca de novo ao sair do app, diagnóstico de conexão e picture-in-picture.
 
 ## Instalar
 
@@ -29,7 +29,8 @@ Os canais e títulos dos prints são falsos, gerados por um servidor de teste do
 - Na TV, pelo app Downloader: `uxt-iptv.pages.dev/apk`
 - APK mais recente: [Releases](https://github.com/virjunior/uxt-iptv/releases/latest)
 
-A versão publicada é a 0.5, em desenvolvimento. Quem tem a 0.4 vai instalar a 0.5 como um app separado.
+A versão publicada é a 0.6, em desenvolvimento. Ela instala por cima da 0.5 e mantém as listas. Quem ainda tem a 0.4 vai
+instalar a nova como um app separado.
 
 ## Arquitetura
 
@@ -58,6 +59,8 @@ Telas (Compose) ──> ViewModels ──> Repositórios ──> Room / DataStor
 - **Guia e listas lidos em fluxo** e gravados em lotes, para caber em TV box com pouca memória.
 - **Credenciais cifradas** com chave no Android Keystore.
 - **Testes contra um painel falso**, sem depender de lista real.
+- **Revisões de lógica e de segurança antes de lançar**, com apoio de IA. Os erros encontrados são reproduzidos num teste, sempre
+  que dá, antes da correção.
 
 ## Privacidade
 

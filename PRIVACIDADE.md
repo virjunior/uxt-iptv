@@ -1,6 +1,6 @@
 # Política de privacidade do UXT IPTV
 
-Atualizada em 28/12/2026.
+Atualizada em 29/12/2026.
 
 O UXT IPTV é um reprodutor de vídeo. Ele não fornece conteúdo, não tem servidor próprio e não coleta dados seus.
 
@@ -30,7 +30,7 @@ Não tem anúncios, análise de uso nem relatório automático de erros, e não 
 
 ## Permissões
 
-O app pede só o acesso à internet e a consulta ao estado da rede. Não pede localização, contatos, câmera, microfone nem os seus arquivos.
+O app usa o acesso à internet e a consulta ao estado da rede. Para atualizar a sua lista e o guia uma vez por dia, usa também três permissões do agendador do Android: manter o aparelho acordado enquanto atualiza, retomar o agendamento depois que o aparelho reinicia e trabalhar em segundo plano. Nenhuma delas dá acesso a dados seus. O app não pede localização, contatos, câmera, microfone nem os seus arquivos.
 
 ## Apagar os dados
 
